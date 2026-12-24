@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: calendar-slot-finder-skill
+abstract: "Lets agents parse local .ics files and suggest candidate meeting windows."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/calendar-slot-finder-skill

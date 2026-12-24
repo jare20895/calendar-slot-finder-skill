@@ -1,0 +1,4 @@
+- [ ] Add recurring event expansion for `RRULE` instead of warning-only handling.
+- [ ] Add explicit timezone database support beyond UTC and floating local timestamps.
+- [ ] Add optional working-hours filters per attendee instead of one shared search window.
+- [ ] Add CSV export for downstream scheduling workflows.
